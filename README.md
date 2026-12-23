@@ -52,4 +52,9 @@ Here is a pre-start checklist:
 
 ## Implementation
 
-** ADD YOUR IMPLEMENTATION DOCUMENTATION HERE **
+### how to run app:
+1. build docker image
+```docker build -t hivebox:0.0.1 . ```
+
+2. build and run docker container (run application)
+```docker run --name test1 hivebox:0.0.1 ```
